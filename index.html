@@ -1,0 +1,1105 @@
+<html lang="fr"><head><meta charset="utf-8">
+    <title>Portfolio BTS SIO — Tamyme Kherradj</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style id="aura-editor-visibility-style">
+    .invisible { visibility: hidden !important; }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+    @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
+    .animate-fade-in-delay-1 { animation: fadeIn 0.8s ease-out 0.2s both; }
+    .animate-fade-in-delay-2 { animation: fadeIn 0.8s ease-out 0.4s both; }
+    .animate-fade-in-delay-3 { animation: fadeIn 0.8s ease-out 0.6s both; }
+    .animate-fade-in-delay-4 { animation: fadeIn 0.8s ease-out 0.8s both; }
+    </style>
+    <style class="">
+    @keyframes fadeSlideIn {
+    0% {
+    opacity: 0;
+    transform: translateY(30px);
+    filter: blur(8px);
+    }
+    100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0px);
+    }
+    }
+    </style>
+    <script>
+    (function () {
+    const style = document.createElement("style");
+    style.textContent = `
+    .animate-on-scroll { animation-play-state: paused !important; }
+    .animate-on-scroll.animate { animation-play-state: running !important; }
+    `;
+    document.head.appendChild(style);
+    const once = true;
+    if (!window.__inViewIO) {
+    window.__inViewIO = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+    entry.target.classList.add("animate");
+    if (once) window.__inViewIO.unobserve(entry.target);
+    }
+    });
+    }, { threshold: 0.2, rootMargin: "0px 0px -10% 0px" });
+    }
+    window.initInViewAnimations = function (selector = ".animate-on-scroll") {
+    document.querySelectorAll(selector).forEach((el) => {
+    window.__inViewIO.observe(el);
+    });
+    };
+    document.addEventListener("DOMContentLoaded", () => initInViewAnimations());
+    })();
+    </script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap">
+    <style>
+    .font-geist { font-family: 'Geist', sans-serif !important; }
+    </style>
+    </head>
+    <body class="min-h-full antialiased selection:bg-black selection:text-white xl:bg-gray-950 text-white bg-gray-950" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial">
+    <!-- Background -->
+    <div class="aura-background-component top-0 w-full h-screen -z-10 hue-rotate-15 absolute">
+      <div class="aura-background-component top-0 w-full -z-10 absolute h-full">
+        <div data-us-project="vRUeei6AVOtWgmHT28mN" class="absolute w-full h-full left-0 top-0 -z-10"></div>
+        <script type="text/javascript">
+          !function(){if(!window.UnicornStudio){window.UnicornStudio={isInitialized:!1};var i=document.createElement("script");i.src="https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v1.4.29/dist/unicornStudio.umd.js",i.onload=function(){window.UnicornStudio.isInitialized||(UnicornStudio.init(),window.UnicornStudio.isInitialized=!0)},(document.head || document.body).appendChild(i)}}();
+        </script>
+      </div>
+    </div>
+    
+    <!-- Header -->
+    <header class="sticky z-50 xl:bg-black [animation:fadeSlideIn_1s_ease-out_0.1s_both] bg-black/70 border-gray-800 border-b top-0 backdrop-blur-xl">
+      <div class="sm:px-8 sm:pt-2 sm:pb-2 max-w-7xl mr-auto ml-auto pt-2 pr-6 pb-2 pl-6">
+        <div class="flex gap-4 h-16 gap-x-4 gap-y-4 items-center justify-between">
+          <!-- Brand Container -->
+          <div class="flex xl:gap-x-0 gap-x-0 gap-y-3 items-center">
+            <a href="#" class="text-xl font-semibold tracking-tight text-white">TK</a>
+          </div>
+    
+          <!-- Desktop Nav -->
+          <nav class="hidden md:flex items-center gap-8">
+            <a class="text-sm transition text-white/60 hover:text-white" href="#presentation">
+              Présentation
+            </a>
+            <a class="text-sm transition text-white/60 hover:text-white" href="#competences">
+              Compétences
+            </a>
+            <a class="text-sm transition text-white/60 hover:text-white" href="#projets">
+              Projets
+            </a>
+            <a class="text-sm transition text-white/60 hover:text-white" href="#tableau">
+              Tableau
+            </a>
+            <a class="text-sm transition text-white/60 hover:text-white" href="#stage">
+              Stage
+            </a>
+          </nav>
+    
+          <!-- Actions -->
+          <div class="flex gap-3 gap-x-3 gap-y-3 items-center">
+            <a href="#contact" class="hidden sm:inline-flex min-w-[120px] cursor-pointer transition-all duration-[1000ms] ease-[cubic-bezier(0.15,0.83,0.66,1)] hover:-translate-y-[3px] hover:text-white overflow-hidden font-medium text-white/70 tracking-tight bg-white/5 border-white/10 border rounded-xl pt-3 pr-4 pb-3 pl-4 relative shadow-[0_2.8px_2.2px_rgba(0,0,0,0.3),_0_6.7px_5.3px_rgba(0,0,0,0.35),_0_12.5px_10px_rgba(0,0,0,0.4)] items-center justify-center group">
+              <span class="relative z-10 text-sm font-medium transition-all duration-500 ease-out group-hover:transform group-hover:translate-y-8 group-hover:opacity-0 group-hover:blur-md">Contact</span>
+              <span class="absolute inset-0 z-10 flex items-center justify-center text-sm font-medium transition-all duration-300 ease-in-out transform -translate-y-8 group-hover:translate-y-0 group-hover:opacity-100 group-hover:blur-none opacity-0 blur-md">Contact</span>
+              <span aria-hidden="true" class="absolute bottom-0 left-1/2 h-[1px] w-[70%] -translate-x-1/2 transition-all duration-[1000ms] ease-[cubic-bezier(0.15,0.83,0.66,1)] group-hover:opacity-80 bg-gradient-to-r from-transparent via-white/40 to-transparent blur-[2px]"></span>
+              <span aria-hidden="true" class="absolute bottom-0 left-0 right-0 h-[100%] group-hover:opacity-60 transition-all duration-[1000ms] ease-[cubic-bezier(0.15,0.83,0.66,1)] pointer-events-none bg-gradient-to-t from-white/10 via-white/5 to-transparent"></span>
+            </a>
+            <button id="mobile-menu-btn" class="md:hidden inline-flex items-center justify-center rounded-lg border h-9 w-9 transition border-white/5 bg-black text-white/70 hover:bg-white/5" aria-label="Open menu">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu w-4 h-4" style="stroke-width: 1.5;">
+                <path d="M4 5h16"></path>
+                <path d="M4 12h16"></path>
+                <path d="M4 19h16"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    
+      <!-- Mobile Menu Panel -->
+      <div id="mobile-menu" class="md:hidden hidden border-t backdrop-blur border-white/5 bg-black/80" style="display: none;">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 py-4">
+          <nav class="grid grid-cols-2 gap-3">
+            <a class="text-sm px-4 py-3 rounded-xl border transition border-white/5 hover:bg-white/5 text-white/70 hover:text-white" href="#presentation">
+              Présentation
+            </a>
+            <a class="text-sm px-4 py-3 rounded-xl border transition border-white/5 hover:bg-white/5 text-white/70 hover:text-white" href="#competences">
+              Compétences
+            </a>
+            <a class="text-sm px-4 py-3 rounded-xl border transition border-white/5 hover:bg-white/5 text-white/70 hover:text-white" href="#projets">
+              Projets
+            </a>
+            <a class="text-sm px-4 py-3 rounded-xl border transition border-white/5 hover:bg-white/5 text-white/70 hover:text-white" href="#stage">
+              Stage
+            </a>
+            <a class="text-sm px-4 py-3 rounded-xl border transition border-white/5 hover:bg-white/5 text-white/70 hover:text-white" href="#contact">
+              Contact
+            </a>
+          </nav>
+        </div>
+      </div>
+    </header>
+    
+    <!-- Hero -->
+    <section id="presentation" class="sm:px-8 max-w-7xl mt-24 mr-auto mb-24 ml-auto pr-6 pl-6">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 gap-x-12 gap-y-12 items-center">
+        <div class="">
+          <div class="flex animate-fade-in-delay-3 [animation:fadeSlideIn_1s_ease-out_0.2s_both] bg-white/5 w-fit border-white/5 border rounded-full mb-6 pt-1 pr-3 pb-1 pl-3 backdrop-blur gap-x-2 gap-y-2 items-center">
+            <span class="text-xs text-white/70">
+              BTS SIO – Option SLAM – 2024/2025
+            </span>
+          </div>
+          <h1 class="sm:text-7xl lg:text-8xl leading-[1.02] animate-fade-in [animation:fadeSlideIn_1s_ease-out_0.3s_both] text-5xl font-medium text-white tracking-tighter">
+            Tamyme Kherradj
+          </h1>
+          <p class="sm:text-2xl leading-relaxed animate-fade-in-delay-1 [animation:fadeSlideIn_1s_ease-out_0.4s_both] text-xl font-medium text-white/60 tracking-tight mt-6">
+            Développeur Full-Stack en formation, passionné par le développement logiciel et l'intelligence artificielle. Portfolio de compétences BTS SIO.
+          </p>
+    
+          <div class="flex flex-wrap animate-fade-in-delay-2 [animation:fadeSlideIn_1s_ease-out_0.5s_both] mt-10 gap-x-4 gap-y-4 items-center">
+            <a href="#projets" class="group inline-flex min-w-[120px] cursor-pointer transition-all duration-[1000ms] ease-[cubic-bezier(0.15,0.83,0.66,1)] hover:-translate-y-[3px] hover:text-white overflow-hidden font-semibold text-white/70 tracking-tight bg-white/5 border-white/10 border rounded-xl pt-[12px] pr-[20px] pb-[12px] pl-[20px] relative shadow-[0_2.8px_2.2px_rgba(0,0,0,0.3),_0_6.7px_5.3px_rgba(0,0,0,0.35),_0_12.5px_10px_rgba(0,0,0,0.4)] items-center justify-center">
+              <span class="relative z-10 font-medium transition-all duration-500 ease-out group-hover:transform group-hover:translate-y-8 group-hover:opacity-0 group-hover:blur-md rounded-xl">
+                Voir mes projets
+              </span>
+              <span class="z-10 flex items-center justify-center transition-all duration-300 ease-in-out transform -translate-y-8 group-hover:translate-y-0 group-hover:opacity-100 group-hover:blur-none font-medium opacity-0 rounded-xl absolute top-0 right-0 bottom-0 left-0 blur-md">
+                Voir mes projets
+              </span>
+              <span aria-hidden="true" class="absolute bottom-0 left-1/2 h-[1px] w-[70%] -translate-x-1/2 transition-all duration-[1000ms] ease-[cubic-bezier(0.15,0.83,0.66,1)] group-hover:opacity-80 bg-gradient-to-r from-transparent via-white/40 to-transparent blur-[2px] rounded-xl"></span>
+              <span aria-hidden="true" class="absolute bottom-0 left-0 right-0 h-[100%] group-hover:opacity-60 transition-all duration-[1000ms] ease-[cubic-bezier(0.15,0.83,0.66,1)] pointer-events-none bg-gradient-to-t from-white/10 via-white/5 to-transparent rounded-xl"></span>
+            </a>
+            <a href="cv" target="_blank" class="inline-flex items-center gap-2 transition min-w-[120px] justify-center hover:bg-white/10 hover:text-white font-normal text-white/70 bg-white/5 border-white/10 border rounded-xl pt-[12px] pr-[20px] pb-[12px] pl-[20px]">
+              Mon CV
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" style="stroke-width: 1.5;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Objectifs professionnels -->
+    <div class="sm:px-8 sm:gap-y-0 sm:mt-48 max-w-7xl mt-24 mr-auto mb-24 ml-auto pr-6 pl-6 space-y-6 gap-x-y-0 gap-y-0">
+      <div class="flex xl:pl-0 xl:pr-0 xl:mb-6 [animation:fadeSlideIn_1s_ease-out_0.1s_both] animate-on-scroll text-white/40 max-w-7xl mt-6 mr-auto mb-6 ml-auto pr-0 pl-0 gap-x-2 gap-y-2 items-center">
+        <span class="text-base">+</span>
+        <div class="h-px flex-1 bg-white/10"></div>
+        <span class="text-base">+</span>
+      </div>
+      <section class="sm:pl-0 sm:pr-0 max-w-7xl mr-auto mb-12 ml-auto pr-6 pl-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between pb-6 gap-x-4 gap-y-4">
+          <div class="flex flex-col gap-3">
+            <h2 class="sm:text-5xl [animation:fadeSlideIn_1s_ease-out_0.2s_both] animate-on-scroll text-4xl font-medium text-white tracking-tighter">
+              Objectifs professionnels
+            </h2>
+            <span class="[animation:fadeSlideIn_1s_ease-out_0.3s_both] animate-on-scroll text-lg text-white/50 max-w-3xl">
+              Curieux, rigoureux et motivé, je m'investis pleinement dans des projets concrets afin de renforcer mes compétences techniques et professionnelles.
+            </span>
+          </div>
+        </div>
+      </section>
+    
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 [animation:fadeSlideIn_1s_ease-out_0.4s_both] animate-on-scroll">
+        <!-- Court terme -->
+        <div class="group relative overflow-hidden ring-1 ring-white/10 bg-gray-900/60 rounded-3xl p-6 backdrop-blur hover:ring-white/20 transition">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-400"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+            </div>
+            <span class="text-sm font-medium text-emerald-400">Court terme</span>
+          </div>
+          <h3 class="text-xl font-medium text-white tracking-tight mb-2">Valider le BTS SIO</h3>
+          <p class="text-sm text-white/60">Consolider mes compétences en développement web et applicatif.</p>
+        </div>
+    
+        <!-- Moyen terme -->
+        <div class="group relative overflow-hidden ring-1 ring-white/10 bg-gray-900/60 rounded-3xl p-6 backdrop-blur hover:ring-white/20 transition">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-indigo-500/20 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-400"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg>
+            </div>
+            <span class="text-sm font-medium text-indigo-400">Moyen terme</span>
+          </div>
+          <h3 class="text-xl font-medium text-white tracking-tight mb-2">Master Data & IA</h3>
+          <p class="text-sm text-white/60">Poursuivre mes études avec un master spécialisé en data et intelligence artificielle.</p>
+        </div>
+    
+        <!-- Long terme -->
+        <div class="group relative overflow-hidden ring-1 ring-white/10 bg-gray-900/60 rounded-3xl p-6 backdrop-blur hover:ring-white/20 transition">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-purple-500/20 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-purple-400"><path d="M12 2v8"></path><path d="m4.93 10.93 1.41 1.41"></path><path d="M2 18h2"></path><path d="M20 18h2"></path><path d="m19.07 10.93-1.41 1.41"></path><path d="M22 22H2"></path><path d="m8 6 4-4 4 4"></path><path d="M16 18a4 4 0 0 0-8 0"></path></svg>
+            </div>
+            <span class="text-sm font-medium text-purple-400">Long terme</span>
+          </div>
+          <h3 class="text-xl font-medium text-white tracking-tight mb-2">Expert IA & Cloud</h3>
+          <p class="text-sm text-white/60">Me spécialiser à fond dans l'intelligence artificielle et le cloud computing.</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Compétences Section -->
+    <div id="competences" class="sm:px-8 sm:gap-y-0 sm:mt-48 max-w-7xl mt-24 mr-auto mb-24 ml-auto pr-6 pl-6 space-y-6 gap-x-y-0 gap-y-0">
+      <div class="flex xl:pl-0 xl:pr-0 xl:mb-6 [animation:fadeSlideIn_1s_ease-out_0.1s_both] animate-on-scroll text-white/40 max-w-7xl mt-6 mr-auto mb-6 ml-auto pr-0 pl-0 gap-x-2 gap-y-2 items-center">
+        <span class="text-base">+</span>
+        <div class="h-px flex-1 bg-white/10"></div>
+        <span class="text-base">+</span>
+      </div>
+      <section class="sm:pl-0 sm:pr-0 max-w-7xl mr-auto mb-12 ml-auto pr-6 pl-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between pb-6 gap-x-4 gap-y-4">
+          <div class="flex flex-col gap-3">
+            <h2 class="sm:text-5xl [animation:fadeSlideIn_1s_ease-out_0.2s_both] animate-on-scroll text-4xl font-medium text-white tracking-tighter">
+              Compétences acquises
+            </h2>
+            <span class="[animation:fadeSlideIn_1s_ease-out_0.3s_both] animate-on-scroll text-lg text-white/50">
+              Compétences techniques et transversales développées durant ma formation BTS SIO.
+            </span>
+          </div>
+        </div>
+      </section>
+    
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 [animation:fadeSlideIn_1s_ease-out_0.4s_both] animate-on-scroll">
+        <!-- Compétences techniques -->
+        <div class="ring-1 ring-white/10 bg-gray-900/60 rounded-3xl p-8 backdrop-blur">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-blue-400"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3 class="text-2xl font-medium text-white tracking-tight">Compétences techniques</h3>
+          </div>
+          
+          <div class="space-y-4">
+            <div>
+              <h4 class="text-sm font-medium text-white/80 mb-2">Langages & Technologies</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">HTML5</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">CSS3</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">JavaScript</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">PHP 7</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">C#</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">NodeJS</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">React</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">Symfony</span>
+              </div>
+            </div>
+            
+            <div>
+              <h4 class="text-sm font-medium text-white/80 mb-2">Bases de données</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">MySQL</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">Supabase</span>
+              </div>
+            </div>
+            
+            <div>
+              <h4 class="text-sm font-medium text-white/80 mb-2">Outils & Environnements</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">Git</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">GitHub</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">MAMP</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">XAMPP</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">n8n</span>
+              </div>
+            </div>
+          </div>
+        </div>
+    
+        <!-- Compétences transversales -->
+        <div class="ring-1 ring-white/10 bg-gray-900/60 rounded-3xl p-8 backdrop-blur">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-amber-500/20 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-amber-400"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3 class="text-2xl font-medium text-white tracking-tight">Compétences transversales</h3>
+          </div>
+          
+          <div class="space-y-4">
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 ring-1 ring-white/10">
+              <div class="w-8 h-8 rounded-lg bg-emerald-500/20 flex items-center justify-center flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-400"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <div>
+                <h4 class="text-sm font-medium text-white mb-1">Travail en équipe</h4>
+                <p class="text-xs text-white/60">Collaboration efficace sur des projets communs</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 ring-1 ring-white/10">
+              <div class="w-8 h-8 rounded-lg bg-blue-500/20 flex items-center justify-center flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-blue-400"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"></path><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path><path d="M12 2v2"></path><path d="M12 22v-2"></path><path d="m17 20.66-1-1.73"></path><path d="M11 10.27 7 3.34"></path></svg>
+              </div>
+              <div>
+                <h4 class="text-sm font-medium text-white mb-1">Autonomie et rigueur</h4>
+                <p class="text-xs text-white/60">Capacité à travailler de manière indépendante</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 ring-1 ring-white/10">
+              <div class="w-8 h-8 rounded-lg bg-purple-500/20 flex items-center justify-center flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-purple-400"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+              </div>
+              <div>
+                <h4 class="text-sm font-medium text-white mb-1">Analyse des besoins</h4>
+                <p class="text-xs text-white/60">Compréhension et formalisation des exigences</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 ring-1 ring-white/10">
+              <div class="w-8 h-8 rounded-lg bg-rose-500/20 flex items-center justify-center flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-rose-400"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+              </div>
+              <div>
+                <h4 class="text-sm font-medium text-white mb-1">Organisation et gestion du temps</h4>
+                <p class="text-xs text-white/60">Planification et respect des délais</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Projets Section -->
+    <div id="projets" class="sm:px-8 sm:gap-y-0 sm:mt-48 max-w-7xl mt-24 mr-auto mb-24 ml-auto pr-6 pl-6 space-y-6 gap-x-y-0 gap-y-0">
+      <div class="flex xl:pl-0 xl:pr-0 xl:mb-6 [animation:fadeSlideIn_1s_ease-out_0.1s_both] animate-on-scroll text-white/40 max-w-7xl mt-6 mr-auto mb-6 ml-auto pr-0 pl-0 gap-x-2 gap-y-2 items-center">
+        <span class="text-base">+</span>
+        <div class="h-px flex-1 bg-white/10"></div>
+        <span class="text-base">+</span>
+      </div>
+      <section class="sm:pl-0 sm:pr-0 max-w-7xl mr-auto mb-12 ml-auto pr-6 pl-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between pb-6 gap-x-4 gap-y-4">
+          <div class="flex flex-col gap-3">
+            <h2 class="sm:text-5xl [animation:fadeSlideIn_1s_ease-out_0.2s_both] animate-on-scroll text-4xl font-medium text-white tracking-tighter">
+              Projets réalisés
+            </h2>
+            <span class="[animation:fadeSlideIn_1s_ease-out_0.3s_both] animate-on-scroll text-lg text-white/50">
+              Découvrez les projets que j'ai réalisés durant ma formation et mon stage en entreprise.
+            </span>
+          </div>
+        </div>
+      </section>
+    
+      <!-- Sous-section : Projets de Stage -->
+    <div class="mb-8">
+      <h3 class="text-2xl font-medium text-white tracking-tight mb-6 flex items-center gap-3">
+        <span class="w-8 h-8 rounded-lg bg-violet-500/20 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-violet-400"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+        </span>
+        Réalisations en milieu professionnel
+        <span class="text-sm font-normal text-white/40">— Fiesta Informatique (Avril-Juin 2025)</span>
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 [animation:fadeSlideIn_1s_ease-out_0.4s_both] animate-on-scroll">
+        <!-- Stage 1 -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-2xl overflow-hidden backdrop-blur hover:ring-violet-500/30 transition p-5">
+          <div class="flex items-start gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-violet-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-violet-400"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg>
+            </div>
+            <div>
+              <h4 class="text-base font-semibold text-white">Système IA Agentique</h4>
+              <span class="text-xs text-violet-400">04/2025</span>
+            </div>
+          </div>
+          <p class="text-sm text-white/60 mb-3">Conception d'un système IA sur mesure pour automatiser les comptes rendus d'activités journaliers et hebdomadaires.</p>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">n8n</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">IA</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Automatisation</span>
+          </div>
+        </article>
+
+        <!-- Stage 2 -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-2xl overflow-hidden backdrop-blur hover:ring-blue-500/30 transition p-5">
+          <div class="flex items-start gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-blue-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-blue-400"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg>
+            </div>
+            <div>
+              <h4 class="text-base font-semibold text-white">Système de Notifications</h4>
+              <span class="text-xs text-blue-400">04/2025</span>
+            </div>
+          </div>
+          <p class="text-sm text-white/60 mb-3">Transformation du système de notification de stockage local à stockage en base de données.</p>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">PHP</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">MySQL</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Backend</span>
+          </div>
+        </article>
+
+        <!-- Stage 3 -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-2xl overflow-hidden backdrop-blur hover:ring-emerald-500/30 transition p-5">
+          <div class="flex items-start gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-400"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+            </div>
+            <div>
+              <h4 class="text-base font-semibold text-white">Système de Bannières</h4>
+              <span class="text-xs text-emerald-400">04/2025</span>
+            </div>
+          </div>
+          <p class="text-sm text-white/60 mb-3">Création d'un système de bannières avec interface admin pour gérer les annonces du site.</p>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Interface Admin</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Frontend</span>
+          </div>
+        </article>
+
+        <!-- Stage 4 -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-2xl overflow-hidden backdrop-blur hover:ring-orange-500/30 transition p-5">
+          <div class="flex items-start gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-orange-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-orange-400"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+            </div>
+            <div>
+              <h4 class="text-base font-semibold text-white">Système de Codes Promo</h4>
+              <span class="text-xs text-orange-400">04/2025</span>
+            </div>
+          </div>
+          <p class="text-sm text-white/60 mb-3">Création d'un système de code promo avec interface admin et interface utilisateur.</p>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Full-Stack</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">UX/UI</span>
+          </div>
+        </article>
+
+        <!-- Stage 5 -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-2xl overflow-hidden backdrop-blur hover:ring-cyan-500/30 transition p-5">
+          <div class="flex items-start gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-cyan-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-cyan-400"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <div>
+              <h4 class="text-base font-semibold text-white">Amélioration UI/UX</h4>
+              <span class="text-xs text-cyan-400">04/2025</span>
+            </div>
+          </div>
+          <p class="text-sm text-white/60 mb-3">Amélioration de fonctionnalité et de l'interface utilisateur des applications internes.</p>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">HTML/CSS</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">JavaScript</span>
+          </div>
+        </article>
+
+        <!-- Stage 6 -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-2xl overflow-hidden backdrop-blur hover:ring-rose-500/30 transition p-5">
+          <div class="flex items-start gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-rose-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-rose-400"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg>
+            </div>
+            <div>
+              <h4 class="text-base font-semibold text-white">GitHub Projects & Kanban</h4>
+              <span class="text-xs text-rose-400">04/2025</span>
+            </div>
+          </div>
+          <p class="text-sm text-white/60 mb-3">Réorganisation du travail avec création d'un GitHub project et revue de la méthode Agile quotidienne.</p>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Agile</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">GitHub</span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Sous-section : Projets de Formation -->
+    <div class="mt-12">
+      <h3 class="text-2xl font-medium text-white tracking-tight mb-6 flex items-center gap-3">
+        <span class="w-8 h-8 rounded-lg bg-indigo-500/20 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-400"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+        </span>
+        Réalisations en cours de formation
+      </h3>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 [animation:fadeSlideIn_1s_ease-out_0.5s_both] animate-on-scroll">
+        <!-- Projet IA Vocal Receptionniste -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-3xl overflow-hidden backdrop-blur hover:ring-emerald-500/30 transition lg:col-span-2">
+          <div class="grid lg:grid-cols-2 gap-0">
+            <div class="relative">
+              <div class="aspect-[16/9] lg:aspect-auto lg:h-full overflow-hidden bg-gradient-to-br from-emerald-600/20 to-teal-900/40 flex items-center justify-center">
+                <div class="w-20 h-20 rounded-2xl bg-emerald-500/30 flex items-center justify-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-300"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path><path d="M14.05 2a9 9 0 0 1 8 7.94"></path><path d="M14.05 6A5 5 0 0 1 18 10"></path></svg>
+                </div>
+              </div>
+              <span class="absolute left-4 top-4 rounded-full bg-emerald-500/20 px-3 py-1.5 text-xs font-medium text-emerald-300 ring-1 ring-inset ring-emerald-500/30 backdrop-blur">
+                Landing Page IA
+              </span>
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-semibold tracking-tight text-white mb-2">
+                Landing Page IA Vocal Réceptionniste
+              </h4>
+              <p class="text-sm text-white/60 mb-4">
+                Site vitrine pour un service de réceptionniste IA qui répond aux appels 24/7. Gestion automatique des appels pour entreprises, garages, cabinets médicaux et restaurants.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-2.5 py-1 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">Landing Page</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-2.5 py-1 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">IA Vocale</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-2.5 py-1 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">Tailwind CSS</span>
+              </div>
+              <div class="border-t border-white/10 pt-4 flex items-center justify-between">
+                <div>
+                  <h5 class="text-xs font-medium text-white/50 uppercase tracking-wider mb-1">Compétences</h5>
+                  <p class="text-xs text-white/60">Présence en ligne • Travail en mode projet</p>
+                </div>
+                <a href="https://ia-receptioniste.tamyme.cloud/" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 text-emerald-300 text-sm font-medium ring-1 ring-emerald-500/30 hover:bg-emerald-500/30 transition">
+                  Voir le site
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projet IA Vocal Restauration -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-3xl overflow-hidden backdrop-blur hover:ring-amber-500/30 transition">
+          <div class="relative">
+            <div class="aspect-[16/9] overflow-hidden bg-gradient-to-br from-amber-600/20 to-orange-900/40 flex items-center justify-center">
+              <div class="w-16 h-16 rounded-2xl bg-amber-500/30 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-amber-300"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"></path></svg>
+              </div>
+            </div>
+            <span class="absolute left-4 top-4 rounded-full bg-amber-500/20 px-3 py-1.5 text-xs font-medium text-amber-300 ring-1 ring-inset ring-amber-500/30 backdrop-blur">
+              IA Vocale
+            </span>
+          </div>
+          <div class="p-5">
+            <h4 class="text-lg font-semibold tracking-tight text-white mb-2">Système IA Vocal Restauration</h4>
+            <p class="text-sm text-white/60 mb-3">Prise de commande vocale IA, envoi à l'ordinateur du restaurant et impression du ticket en cuisine.</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">IA Vocale</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">API</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Automatisation</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projet IA E-commerce -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-3xl overflow-hidden backdrop-blur hover:ring-pink-500/30 transition">
+          <div class="relative">
+            <div class="aspect-[16/9] overflow-hidden bg-gradient-to-br from-pink-600/20 to-rose-900/40 flex items-center justify-center">
+              <div class="w-16 h-16 rounded-2xl bg-pink-500/30 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-pink-300"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>
+              </div>
+            </div>
+            <span class="absolute left-4 top-4 rounded-full bg-pink-500/20 px-3 py-1.5 text-xs font-medium text-pink-300 ring-1 ring-inset ring-pink-500/30 backdrop-blur">
+              IA Agent
+            </span>
+            <span class="absolute right-4 top-4 rounded-full bg-emerald-500/20 px-2 py-1 text-xs font-medium text-emerald-300 ring-1 ring-inset ring-emerald-500/30 backdrop-blur">
+              98% auto
+            </span>
+          </div>
+          <div class="p-5">
+            <h4 class="text-lg font-semibold tracking-tight text-white mb-2">Système IA E-commerce</h4>
+            <p class="text-sm text-white/60 mb-3">Agent IA capable de gérer automatiquement à 98% le service client de boutiques e-commerce.</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Agent IA</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Service Client</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">n8n</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projet Assistant Frigoriste -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-3xl overflow-hidden backdrop-blur hover:ring-sky-500/30 transition">
+          <div class="relative">
+            <div class="aspect-[16/9] overflow-hidden bg-gradient-to-br from-sky-600/20 to-blue-900/40 flex items-center justify-center">
+              <div class="w-16 h-16 rounded-2xl bg-sky-500/30 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-sky-300"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M12 14h.01"></path><path d="M16 10h.01"></path><path d="M16 14h.01"></path><path d="M8 10h.01"></path><path d="M8 14h.01"></path></svg>
+              </div>
+            </div>
+            <span class="absolute left-4 top-4 rounded-full bg-sky-500/20 px-3 py-1.5 text-xs font-medium text-sky-300 ring-1 ring-inset ring-sky-500/30 backdrop-blur">
+              Assistant IA
+            </span>
+          </div>
+          <div class="p-5">
+            <h4 class="text-lg font-semibold tracking-tight text-white mb-2">Assistant IA Frigoriste</h4>
+            <p class="text-sm text-white/60 mb-3">Système IA style assistant capable de gérer le calendrier et les mails d'un frigoriste.</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Calendrier</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Email</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">GPT</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PPE 4 -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-3xl overflow-hidden backdrop-blur hover:ring-violet-500/30 transition">
+          <div class="relative">
+            <div class="aspect-[16/9] overflow-hidden bg-gradient-to-br from-violet-600/20 to-purple-900/40 flex items-center justify-center">
+              <div class="w-16 h-16 rounded-2xl bg-violet-500/30 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-violet-300"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></svg>
+              </div>
+            </div>
+            <span class="absolute left-4 top-4 rounded-full bg-violet-500/20 px-3 py-1.5 text-xs font-medium text-violet-300 ring-1 ring-inset ring-violet-500/30 backdrop-blur">
+              PPE 4
+            </span>
+          </div>
+          <div class="p-5">
+            <h4 class="text-lg font-semibold tracking-tight text-white mb-2">Web App Événements</h4>
+            <p class="text-sm text-white/60 mb-3">Création d'une web app pour la recherche d'événements dans le cadre du PPE 4.</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Web App</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">API</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Projet Groupe</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Site Vitrine Concessionnaire -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-3xl overflow-hidden backdrop-blur hover:ring-red-500/30 transition">
+          <div class="relative">
+            <div class="aspect-[16/9] overflow-hidden bg-gradient-to-br from-red-600/20 to-rose-900/40 flex items-center justify-center">
+              <div class="w-16 h-16 rounded-2xl bg-red-500/30 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-red-300"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.5 2.8C1.4 11.3 1 12.1 1 13v3c0 .6.4 1 1 1h2"></path><circle cx="7" cy="17" r="2"></circle><path d="M9 17h6"></path><circle cx="17" cy="17" r="2"></circle></svg>
+              </div>
+            </div>
+            <span class="absolute left-4 top-4 rounded-full bg-red-500/20 px-3 py-1.5 text-xs font-medium text-red-300 ring-1 ring-inset ring-red-500/30 backdrop-blur">
+              Site Vitrine
+            </span>
+          </div>
+          <div class="p-5">
+            <h4 class="text-lg font-semibold tracking-tight text-white mb-2">Concessionnaire Automobile</h4>
+            <p class="text-sm text-white/60 mb-3">Création d'un site vitrine pour un concessionnaire automobile fictif.</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">HTML/CSS</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Design</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/5 text-white/60">Responsive</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sites API -->
+        <article class="group ring-1 ring-white/10 bg-gray-900/60 rounded-3xl overflow-hidden backdrop-blur hover:ring-teal-500/30 transition lg:col-span-2">
+          <div class="grid lg:grid-cols-3 gap-0">
+            <div class="relative">
+              <div class="aspect-[16/9] lg:aspect-auto lg:h-full overflow-hidden bg-gradient-to-br from-teal-600/20 to-cyan-900/40 flex items-center justify-center">
+                <div class="w-16 h-16 rounded-2xl bg-teal-500/30 flex items-center justify-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-teal-300"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path><path d="M16 17H8"></path><path d="M16 21H8"></path></svg>
+                </div>
+              </div>
+              <span class="absolute left-4 top-4 rounded-full bg-teal-500/20 px-3 py-1.5 text-xs font-medium text-teal-300 ring-1 ring-inset ring-teal-500/30 backdrop-blur">
+                Intégration API
+              </span>
+            </div>
+            <div class="p-6 lg:col-span-2">
+              <h4 class="text-xl font-semibold tracking-tight text-white mb-2">Sites Web avec Intégration API</h4>
+              <p class="text-sm text-white/60 mb-4">Création de plusieurs sites web afin d'intégrer l'utilisation d'API externes et traitement de données.</p>
+              <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                <div class="p-3 rounded-xl bg-white/5 ring-1 ring-white/10">
+                  <h5 class="text-sm font-medium text-white mb-1">🌤️ Site Météo</h5>
+                  <p class="text-xs text-white/60">Affichage des prévisions météo en temps réel via API</p>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5 ring-1 ring-white/10">
+                  <h5 class="text-sm font-medium text-white mb-1">🏳️ Quiz Drapeaux</h5>
+                  <p class="text-xs text-white/60">Jeu quiz avec les drapeaux des différents pays via API</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-2.5 py-1 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">API REST</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-2.5 py-1 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">JavaScript</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-2.5 py-1 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">Fetch API</span>
+                <span class="inline-flex items-center rounded-lg bg-white/5 px-2.5 py-1 text-xs font-medium text-white/70 ring-1 ring-inset ring-white/10">JSON</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+    </div>
+    
+    <!-- Stage Section -->
+    <div id="stage" class="sm:px-8 sm:gap-y-0 sm:mt-48 max-w-7xl mt-24 mr-auto mb-24 ml-auto pr-6 pl-6 space-y-6 gap-x-y-0 gap-y-0">
+      <div class="flex xl:pl-0 xl:pr-0 xl:mb-6 [animation:fadeSlideIn_1s_ease-out_0.1s_both] animate-on-scroll text-white/40 max-w-7xl mt-6 mr-auto mb-6 ml-auto pr-0 pl-0 gap-x-2 gap-y-2 items-center">
+        <span class="text-base">+</span>
+        <div class="h-px flex-1 bg-white/10"></div>
+        <span class="text-base">+</span>
+      </div>
+      <section class="sm:pl-0 sm:pr-0 max-w-7xl mr-auto mb-12 ml-auto pr-6 pl-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between pb-6 gap-x-4 gap-y-4">
+          <div class="flex flex-col gap-3">
+            <h2 class="sm:text-5xl [animation:fadeSlideIn_1s_ease-out_0.2s_both] animate-on-scroll text-4xl font-medium text-white tracking-tighter">
+              Stage en entreprise
+            </h2>
+            <span class="[animation:fadeSlideIn_1s_ease-out_0.3s_both] animate-on-scroll text-lg text-white/50">
+              Mon expérience professionnelle chez Fiesta Informatique en tant que Développeur Full-Stack.
+            </span>
+          </div>
+        </div>
+      </section>
+    
+      <section class="sm:p-8 [animation:fadeSlideIn_1s_ease-out_0.4s_both] animate-on-scroll bg-gray-900/60 max-w-7xl border-white/10 border rounded-3xl mr-auto mb-20 ml-auto pt-6 pr-6 pb-6 pl-6 relative backdrop-blur">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 items-start relative z-10">
+          <!-- Left: Info entreprise -->
+          <div class="flex flex-col min-h-full justify-between">
+            <div class="">
+              <span class="text-sm font-normal text-gray-400">Avril 2025 – Juin 2025</span>
+              <h2 class="text-4xl sm:text-5xl lg:text-6xl leading-[0.95] text-white tracking-tighter mt-2">
+                Fiesta Informatique
+              </h2>
+              <p class="text-lg text-white/60 mt-4">Poste : Développeur Full-Stack</p>
+    
+              <div class="mt-8 relative">
+                <div class="flex flex-col gap-4 relative text-gray-300 bg-transparent pr-4 pl-4">
+                  <div class="relative">
+                    <div class="absolute left-2 top-8 bottom-0 w-px bg-gradient-to-b from-emerald-400 via-indigo-400 to-purple-400"></div>
+                    <div class="flex gap-4 items-start">
+                      <div class="flex-shrink-0 w-4 h-4 z-10 relative bg-gray-900 border-emerald-400 border-2 rounded-full mt-0.5">
+                        <div class="w-1.5 h-1.5 absolute top-0.5 left-0.5 bg-emerald-400 rounded-full"></div>
+                      </div>
+                      <div class="flex-1 pb-6">
+                        <span class="text-sm font-medium text-emerald-300">Développement Frontend</span>
+                        <p class="text-xs text-gray-400 mt-1">Amélioration de fonctionnalités et de l'interface utilisateur</p>
+                      </div>
+                    </div>
+                  </div>
+    
+                  <div class="relative">
+                    <div class="absolute left-2 top-8 bottom-0 w-px bg-gradient-to-b from-indigo-400 to-purple-400"></div>
+                    <div class="flex gap-4 items-start">
+                      <div class="flex-shrink-0 w-4 h-4 rounded-full border-2 border-indigo-400 bg-gray-900 z-10 relative mt-0.5">
+                        <div class="w-1.5 h-1.5 rounded-full bg-indigo-400 absolute top-0.5 left-0.5"></div>
+                      </div>
+                      <div class="flex-1 pb-6">
+                        <span class="text-sm font-medium text-indigo-300">Développement Backend</span>
+                        <p class="text-xs text-gray-400 mt-1">Notifications, bannières, codes promotionnels</p>
+                      </div>
+                    </div>
+                  </div>
+    
+                  <div class="relative">
+                    <div class="absolute left-2 top-8 bottom-0 w-px bg-gradient-to-b from-purple-400 to-rose-400"></div>
+                    <div class="flex items-start gap-4">
+                      <div class="flex-shrink-0 w-4 h-4 rounded-full border-2 border-purple-400 bg-gray-900 z-10 relative mt-0.5">
+                        <div class="w-1.5 h-1.5 rounded-full bg-purple-400 absolute top-0.5 left-0.5"></div>
+                      </div>
+                      <div class="flex-1 pb-6">
+                        <span class="text-sm font-medium text-purple-300">Agents IA</span>
+                        <p class="text-xs text-gray-400 mt-1">Conception et automatisation avec n8n</p>
+                      </div>
+                    </div>
+                  </div>
+    
+                  <div class="relative">
+                    <div class="flex items-start gap-4">
+                      <div class="flex-shrink-0 w-4 h-4 rounded-full border-2 border-rose-400 bg-gray-900 z-10 relative mt-0.5">
+                        <div class="w-1.5 h-1.5 rounded-full bg-rose-400 absolute top-0.5 left-0.5"></div>
+                      </div>
+                      <div class="flex-1">
+                        <span class="text-sm font-medium text-rose-300">Travail collaboratif</span>
+                        <p class="text-xs text-gray-400 mt-1">Utilisation de Git/GitHub et méthodologie Agile (Kanban)</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+    
+            <div class="w-full mt-10">
+              <div class="">
+                <p class="text-sm font-medium text-white tracking-tight">Bilan personnel</p>
+                <p class="text-sm text-gray-300 mt-1 max-w-sm">
+                  Ce stage m'a permis de renforcer mes compétences techniques, de travailler en équipe sur des projets concrets et de mieux comprendre les exigences du monde professionnel.
+                </p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Right: Compétences développées -->
+          <div class="space-y-4">
+            <h3 class="text-xl font-medium text-white tracking-tight mb-6">Compétences développées en stage</h3>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-xl bg-white/5 ring-1 ring-white/10">
+                <div class="w-10 h-10 rounded-lg bg-blue-500/20 flex items-center justify-center mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-blue-400"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </div>
+                <h4 class="text-sm font-medium text-white mb-1">Développement Full-Stack</h4>
+                <p class="text-xs text-white/60">Frontend & Backend</p>
+              </div>
+              
+              <div class="p-4 rounded-xl bg-white/5 ring-1 ring-white/10">
+                <div class="w-10 h-10 rounded-lg bg-orange-500/20 flex items-center justify-center mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-orange-400"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                </div>
+                <h4 class="text-sm font-medium text-white mb-1">Git & GitHub</h4>
+                <p class="text-xs text-white/60">Versioning professionnel</p>
+              </div>
+              
+              <div class="p-4 rounded-xl bg-white/5 ring-1 ring-white/10">
+                <div class="w-10 h-10 rounded-lg bg-green-500/20 flex items-center justify-center mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-green-400"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg>
+                </div>
+                <h4 class="text-sm font-medium text-white mb-1">Méthodologie Agile</h4>
+                <p class="text-xs text-white/60">Kanban</p>
+              </div>
+              
+              <div class="p-4 rounded-xl bg-white/5 ring-1 ring-white/10">
+                <div class="w-10 h-10 rounded-lg bg-violet-500/20 flex items-center justify-center mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-violet-400"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg>
+                </div>
+                <h4 class="text-sm font-medium text-white mb-1">Automatisation IA</h4>
+                <p class="text-xs text-white/60">Agents intelligents</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    
+    <!-- Tableau de compétences -->
+    <div id="tableau" class="sm:px-8 sm:gap-y-0 sm:mt-48 max-w-7xl mt-24 mr-auto mb-24 ml-auto pr-6 pl-6 space-y-6 gap-x-y-0 gap-y-0">
+      <div class="flex xl:pl-0 xl:pr-0 xl:mb-6 [animation:fadeSlideIn_1s_ease-out_0.1s_both] animate-on-scroll text-white/40 max-w-7xl mt-6 mr-auto mb-6 ml-auto pr-0 pl-0 gap-x-2 gap-y-2 items-center">
+        <span class="text-base">+</span>
+        <div class="h-px flex-1 bg-white/10"></div>
+        <span class="text-base">+</span>
+      </div>
+      
+      <section class="sm:pl-0 sm:pr-0 max-w-7xl mr-auto mb-8 ml-auto pr-6 pl-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between pb-6 gap-x-4 gap-y-4">
+          <div class="flex flex-col gap-3">
+            <h2 class="sm:text-5xl [animation:fadeSlideIn_1s_ease-out_0.2s_both] animate-on-scroll text-4xl font-medium text-white tracking-tighter">
+              Tableau de synthèse
+            </h2>
+            <span class="[animation:fadeSlideIn_1s_ease-out_0.3s_both] animate-on-scroll text-lg text-white/50">
+              Référentiel BTS SIO — Option SLAM — Session 2025
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Les 6 blocs de compétences -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 [animation:fadeSlideIn_1s_ease-out_0.4s_both] animate-on-scroll">
+        
+        <!-- Bloc 1 : Gérer le patrimoine informatique -->
+        <div class="ring-1 ring-white/10 bg-gray-900/60 rounded-2xl p-5 backdrop-blur hover:ring-emerald-500/30 transition group">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-400"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect><rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+            </div>
+            <h3 class="text-sm font-semibold text-white">Gérer le patrimoine informatique</h3>
+          </div>
+          <ul class="text-xs text-white/60 space-y-2">
+            <li class="flex items-start gap-2"><span class="text-emerald-400 mt-0.5">•</span>Recenser et identifier les ressources numériques</li>
+            <li class="flex items-start gap-2"><span class="text-emerald-400 mt-0.5">•</span>Exploiter des référentiels, normes et standards</li>
+            <li class="flex items-start gap-2"><span class="text-emerald-400 mt-0.5">•</span>Mettre en place et vérifier les niveaux d'habilitation</li>
+            <li class="flex items-start gap-2"><span class="text-emerald-400 mt-0.5">•</span>Vérifier les conditions de continuité d'un service</li>
+            <li class="flex items-start gap-2"><span class="text-emerald-400 mt-0.5">•</span>Gérer des sauvegardes</li>
+          </ul>
+          <div class="mt-4 pt-3 border-t border-white/10">
+            <span class="text-xs text-emerald-400 font-medium">6 projets associés</span>
+          </div>
+        </div>
+
+        <!-- Bloc 2 : Répondre aux incidents -->
+        <div class="ring-1 ring-white/10 bg-gray-900/60 rounded-2xl p-5 backdrop-blur hover:ring-blue-500/30 transition group">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-blue-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-blue-400"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+            </div>
+            <h3 class="text-sm font-semibold text-white">Répondre aux incidents et demandes</h3>
+          </div>
+          <ul class="text-xs text-white/60 space-y-2">
+            <li class="flex items-start gap-2"><span class="text-blue-400 mt-0.5">•</span>Collecter, suivre et orienter des demandes</li>
+            <li class="flex items-start gap-2"><span class="text-blue-400 mt-0.5">•</span>Traiter des demandes concernant les services réseau</li>
+            <li class="flex items-start gap-2"><span class="text-blue-400 mt-0.5">•</span>Traiter des demandes concernant les applications</li>
+          </ul>
+          <div class="mt-4 pt-3 border-t border-white/10">
+            <span class="text-xs text-blue-400 font-medium">8 projets associés</span>
+          </div>
+        </div>
+
+        <!-- Bloc 3 : Développer la présence en ligne -->
+        <div class="ring-1 ring-white/10 bg-gray-900/60 rounded-2xl p-5 backdrop-blur hover:ring-violet-500/30 transition group">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-violet-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-violet-400"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <h3 class="text-sm font-semibold text-white">Développer la présence en ligne</h3>
+          </div>
+          <ul class="text-xs text-white/60 space-y-2">
+            <li class="flex items-start gap-2"><span class="text-violet-400 mt-0.5">•</span>Participer à la valorisation de l'image de l'organisation</li>
+            <li class="flex items-start gap-2"><span class="text-violet-400 mt-0.5">•</span>Référencer les services en ligne</li>
+            <li class="flex items-start gap-2"><span class="text-violet-400 mt-0.5">•</span>Participer à l'évolution d'un site Web</li>
+          </ul>
+          <div class="mt-4 pt-3 border-t border-white/10">
+            <span class="text-xs text-violet-400 font-medium">10 projets associés</span>
+          </div>
+        </div>
+
+        <!-- Bloc 4 : Travailler en mode projet -->
+        <div class="ring-1 ring-white/10 bg-gray-900/60 rounded-2xl p-5 backdrop-blur hover:ring-amber-500/30 transition group">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-amber-400"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3 class="text-sm font-semibold text-white">Travailler en mode projet</h3>
+          </div>
+          <ul class="text-xs text-white/60 space-y-2">
+            <li class="flex items-start gap-2"><span class="text-amber-400 mt-0.5">•</span>Analyser les objectifs et les modalités d'organisation</li>
+            <li class="flex items-start gap-2"><span class="text-amber-400 mt-0.5">•</span>Planifier les activités</li>
+            <li class="flex items-start gap-2"><span class="text-amber-400 mt-0.5">•</span>Évaluer les indicateurs de suivi et analyser les écarts</li>
+          </ul>
+          <div class="mt-4 pt-3 border-t border-white/10">
+            <span class="text-xs text-amber-400 font-medium">9 projets associés</span>
+          </div>
+        </div>
+
+        <!-- Bloc 5 : Mettre à disposition un service -->
+        <div class="ring-1 ring-white/10 bg-gray-900/60 rounded-2xl p-5 backdrop-blur hover:ring-rose-500/30 transition group">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-rose-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-rose-400"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3 class="text-sm font-semibold text-white">Mettre à disposition un service informatique</h3>
+          </div>
+          <ul class="text-xs text-white/60 space-y-2">
+            <li class="flex items-start gap-2"><span class="text-rose-400 mt-0.5">•</span>Réaliser les tests d'intégration et d'acceptation</li>
+            <li class="flex items-start gap-2"><span class="text-rose-400 mt-0.5">•</span>Déployer un service</li>
+            <li class="flex items-start gap-2"><span class="text-rose-400 mt-0.5">•</span>Accompagner les utilisateurs dans la mise en place</li>
+          </ul>
+          <div class="mt-4 pt-3 border-t border-white/10">
+            <span class="text-xs text-rose-400 font-medium">7 projets associés</span>
+          </div>
+        </div>
+
+        <!-- Bloc 6 : Organiser son développement professionnel -->
+        <div class="ring-1 ring-white/10 bg-gray-900/60 rounded-2xl p-5 backdrop-blur hover:ring-cyan-500/30 transition group">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-cyan-500/20 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-cyan-400"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </div>
+            <h3 class="text-sm font-semibold text-white">Organiser son développement professionnel</h3>
+          </div>
+          <ul class="text-xs text-white/60 space-y-2">
+            <li class="flex items-start gap-2"><span class="text-cyan-400 mt-0.5">•</span>Mettre en place son environnement d'apprentissage</li>
+            <li class="flex items-start gap-2"><span class="text-cyan-400 mt-0.5">•</span>Mettre en œuvre des outils de veille informationnelle</li>
+            <li class="flex items-start gap-2"><span class="text-cyan-400 mt-0.5">•</span>Gérer son identité professionnelle</li>
+            <li class="flex items-start gap-2"><span class="text-cyan-400 mt-0.5">•</span>Développer son projet professionnel</li>
+          </ul>
+          <div class="mt-4 pt-3 border-t border-white/10">
+            <span class="text-xs text-cyan-400 font-medium">4 projets associés</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bouton télécharger -->
+      <div class="[animation:fadeSlideIn_1s_ease-out_0.5s_both] animate-on-scroll text-center mt-8">
+        <a href="tableau%20de%20comp%C3%A9tences%20tamyme.pdf" target="_blank" class="group inline-flex items-center gap-3 min-w-[200px] cursor-pointer transition-all duration-[1000ms] ease-[cubic-bezier(0.15,0.83,0.66,1)] hover:-translate-y-[3px] hover:text-white overflow-hidden font-medium text-white/70 tracking-tight bg-indigo-500/20 border-indigo-500/30 border rounded-xl pt-[14px] pr-[24px] pb-[14px] pl-[24px] relative shadow-[0_2.8px_2.2px_rgba(0,0,0,0.3),_0_6.7px_5.3px_rgba(0,0,0,0.35),_0_12.5px_10px_rgba(0,0,0,0.4)] justify-center hover:bg-indigo-500/30">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-400"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          <span class="font-medium text-indigo-300">Télécharger le tableau complet</span>
+        </a>
+      </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer id="contact" class="sm:px-8 sm:mt-48 [animation:fadeSlideIn_1s_ease-out_0.1s_both] animate-on-scroll max-w-full border-white/5 border-t mt-48 mr-auto ml-auto pt-16 pr-6 pb-12 pl-6">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+          <div>
+            <h5 class="text-sm uppercase tracking-wider font-medium mb-4 text-white/80">
+              Portfolio
+            </h5>
+            <ul class="space-y-3 text-base text-white/70">
+              <li><a class="transition hover:text-white" href="#presentation">Présentation</a></li>
+              <li><a class="transition hover:text-white" href="#competences">Compétences</a></li>
+              <li><a class="transition hover:text-white" href="#projets">Projets</a></li>
+              <li><a class="transition hover:text-white" href="#stage">Stage</a></li>
+              <li><a class="transition hover:text-white" href="#tableau">Tableau de synthèse</a></li>
+            </ul>
+          </div>
+    
+          <div>
+            <h5 class="text-sm uppercase tracking-wider font-medium mb-4 text-white/80">
+              Formation
+            </h5>
+            <ul class="space-y-3 text-base text-white/70">
+              <li><span>BTS SIO — Option SLAM</span></li>
+              <li><span>Lycée Jean Vilar</span></li>
+              <li><span>Session 2025</span></li>
+            </ul>
+          </div>
+    
+          <div>
+            <h5 class="text-sm uppercase tracking-wider font-medium mb-4 text-white/80">
+              Annexes
+            </h5>
+            <ul class="space-y-3 text-base text-white/70">
+              <li><a class="transition hover:text-white" href="cv" target="_blank">CV</a></li>
+              <li><a class="transition hover:text-white" href="#">GitHub</a></li>
+              <li><a class="transition hover:text-white" href="#">Documentation</a></li>
+            </ul>
+          </div>
+    
+          <div>
+            <h5 class="text-sm uppercase tracking-wider font-medium mb-4 text-white/80">
+              Contact
+            </h5>
+            <p class="text-base text-white/60 mb-4">
+              N'hésitez pas à me contacter pour toute question.
+            </p>
+            <a href="mailto:contact@tamyme.fr" class="group inline-flex min-w-[120px] cursor-pointer transition-all duration-[1000ms] ease-[cubic-bezier(0.15,0.83,0.66,1)] hover:-translate-y-[3px] hover:text-white overflow-hidden font-medium text-white/70 tracking-tight bg-white/5 border-white/10 border rounded-xl pt-[12px] pr-[20px] pb-[12px] pl-[20px] relative shadow-[0_2.8px_2.2px_rgba(0,0,0,0.3),_0_6.7px_5.3px_rgba(0,0,0,0.35),_0_12.5px_10px_rgba(0,0,0,0.4)] items-center justify-center">
+              <span class="relative z-10 font-medium transition-all duration-500 ease-out group-hover:transform group-hover:translate-y-8 group-hover:opacity-0 group-hover:blur-md rounded-xl">
+                Me contacter
+              </span>
+              <span class="z-10 flex items-center justify-center transition-all duration-300 ease-in-out transform -translate-y-8 group-hover:translate-y-0 group-hover:opacity-100 group-hover:blur-none font-medium opacity-0 rounded-xl absolute top-0 right-0 bottom-0 left-0 blur-md">
+                Me contacter
+              </span>
+              <span aria-hidden="true" class="absolute bottom-0 left-1/2 h-[1px] w-[70%] -translate-x-1/2 transition-all duration-[1000ms] ease-[cubic-bezier(0.15,0.83,0.66,1)] group-hover:opacity-80 bg-gradient-to-r from-transparent via-white/40 to-transparent blur-[2px] rounded-xl"></span>
+              <span aria-hidden="true" class="absolute bottom-0 left-0 right-0 h-[100%] group-hover:opacity-60 transition-all duration-[1000ms] ease-[cubic-bezier(0.15,0.83,0.66,1)] pointer-events-none bg-gradient-to-t from-white/10 via-white/5 to-transparent rounded-xl"></span>
+            </a>
+          </div>
+        </div>
+    
+        <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div class="flex items-center gap-6">
+            <span class="text-xl font-semibold tracking-tight text-white">TK</span>
+            <div class="flex items-center gap-4 text-base text-white/60">
+              <span>© 2025 Tamyme Kherradj</span>
+              <span class="hidden sm:inline text-white/20">|</span>
+              <span>Portfolio BTS SIO</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <a aria-label="GitHub" class="inline-flex h-10 w-10 items-center justify-center rounded-xl transition bg-white/5 text-white/70 hover:text-white hover:bg-white/10" href="#" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" style="stroke-width: 1.5;">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </a>
+            <a aria-label="LinkedIn" class="inline-flex h-10 w-10 items-center justify-center rounded-xl transition bg-white/5 text-white/70 hover:text-white hover:bg-white/10" href="https://linkedin.com/in/tamyme" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" style="stroke-width: 1.5;">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a aria-label="Email" class="inline-flex h-10 w-10 items-center justify-center rounded-xl transition bg-white/5 text-white/70 hover:text-white hover:bg-white/10" href="mailto:contact@tamyme.fr">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" style="stroke-width: 1.5;">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+    <script>
+      // Initialize Lucide icons
+      lucide.createIcons();
+    
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+    
+      mobileMenuBtn?.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+      });
+    </script>
+    
+    </body></html>
